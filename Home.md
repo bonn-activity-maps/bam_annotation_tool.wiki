@@ -2,6 +2,13 @@
 - Create persistent volume for storing videos:
 **sudo docker volume create \<volume name\>**
 - To build:
-**sudo docker build -t \<name\> .**
+**sudo docker-compose build \<service\>**
 - To run:
-**sudo docker run -p 8888:5000 --name \<other name\> --mount src=\<volume name\>,dst=/usr/storage \<name\>**
+**sudo docker-compose up \<service\>**
+
+# Requirements
+- Docker and docker composer
+- Mongo client for initializing DB: **sudo apt install mongodb-clients**
+
+# Initialize DB
+mongo 172.18.0.2:27017/users initialize.js
