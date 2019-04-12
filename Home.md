@@ -8,7 +8,14 @@
 **sudo docker-compose build \<service\>**
 - To run:
 **sudo docker-compose up \<service\>**
+- Alternative:
+**sudo ./launch.sh** (Check the options with -h)
 
 
 # Initialize DB
-mongo 172.18.0.2:27017/users initialize.js
+(inside src/)
+**mongo 172.18.0.2:27017/users db/initialize.js**
+
+# Reset DB
+(inside src/)
+**mongo 172.18.0.2:27017/users db/reset.js**
