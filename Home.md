@@ -1,6 +1,7 @@
 # Requirements
-- Docker and docker composer
-- Mongo client for initializing DB: **sudo apt install mongodb-clients**
+- Docker: **sudo apt-get install docker**
+- Docker compose: **sudo apt-get install docker-compose**
+- Mongo client for initializing DB: **sudo apt-get install mongodb-clients**
 
 # Docker deployment commands (WIP)
 - To build:
