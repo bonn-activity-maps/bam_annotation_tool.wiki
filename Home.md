@@ -5,8 +5,8 @@
 
 # Docker deployment commands (WIP)
 - List of services:
-- - web (build)
-- - db (db)
+  - web (build)
+  - db (up)
 - To build:
 **sudo docker-compose build \<service\>**
 - To run:
