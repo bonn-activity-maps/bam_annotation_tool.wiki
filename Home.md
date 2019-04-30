@@ -18,8 +18,8 @@
 
 # Initialize DB
 (inside src/)
-**mongo 172.18.0.2:27017/users db/initializeUsers.js**
-**mongo 172.18.0.2:27017/videos db/initializeVideos.js**
+- **mongo 172.18.0.2:27017/users db/initializeUsers.js**
+- **mongo 172.18.0.2:27017/videos db/initializeVideos.js**
 
 # Reset DB
 (inside src/)
