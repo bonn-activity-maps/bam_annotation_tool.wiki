@@ -4,6 +4,7 @@
 - Mongo client for initializing DB: **sudo apt-get install mongodb-clients**
 
 # Docker deployment commands (WIP)
+- Execute inside src folder: **cd src/**
 - List of services:
   - web (build)
   - db (up)
