@@ -14,6 +14,8 @@ We use camel case for naming.
 We use **Upload**, **Create**, **Get**, **Update** and **Remove**. 
 
 For example, to manage a user: 
+- `def uploadVideo(data)` is **correct**
+  - `def uploadUser(data)` is most likely **not correct** (see below why).
 - `def createUser(data)` is **correct**.
   -  `def addUser(data)` is **not correct**
 - `def getUser(data)` is **correct**.
@@ -22,8 +24,8 @@ For example, to manage a user:
   - `def deleteUser(data)` is **not correct**.
 
 The difference between Upload and Create is not straightforward, hence:
-- Upload is used to upload data to the server (videos, images, etc).
-- Create is used to create an entry in the database.
+- **Upload** is used to **send data to the server** (videos, images, etc).
+- **Create** is used to **create an entry in the database**.
 
 # Data types
 
