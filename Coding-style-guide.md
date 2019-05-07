@@ -1,0 +1,40 @@
+In this page of the wiki we will explain the coding conventions followed and some other details to keep the code consistent. 
+
+# Coding conventions
+
+We use camel case for naming.
+
+- `def createUser()` is **correct**.
+  - `def create_user()` is **not correct**.
+- `userName = "name"` is **correct**
+  - `user_name = "name"` is **not correct**.
+
+# Database methods
+
+We use **Upload**, **Create**, **Get**, **Update** and **Remove**. 
+
+For example, to manage a user: 
+- `def createUser(data)` is **correct**.
+  -  `def addUser(data)` is **not correct**
+- `def getUser(data)` is **correct**.
+- `def updateUser(data)` is **correct**.
+- `def removeUser(data)` is **correct**.
+  - `def deleteUser(data)` is **not correct**.
+
+The difference between Upload and Create is not straightforward, hence:
+- Upload is used to upload data to the server (videos, images, etc).
+- Create is used to create an entry in the database.
+
+# Data types
+
+## User roles
+
+The user roles are **strings** and defined as:
+- "user": base user without privileges.
+- "admin": user with privileges over one or more datasets.
+- "root": root user with full privileges.
+
+Each role has different privileges:
+- User can only manipulate data assigned to them. 
+- Admin can manage users and tasks for the datasets it is assigned to. 
+- Root can do all of the aforementioned and also manage datasets and admin users.
