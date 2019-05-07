@@ -9,23 +9,23 @@ We use camel case for naming.
 - `userName = "name"` is **correct**
   - `user_name = "name"` is **not correct**.
 
-# Database methods
+# Data handling methods
 
 We use **Upload**, **Create**, **Get**, **Update** and **Remove**. 
 
+The difference between Upload and Create is not straightforward, hence:
+- **Upload** is used to **send data to the server** (videos, images, etc).
+- **Create** is used to **create an entry in the database**.
+
 For example, to manage a user: 
 - `def uploadVideo(data)` is **correct**
-  - `def uploadUser(data)` is most likely **not correct** (see below why).
+  - `def uploadUser(data)` is most likely **not correct** (see above why).
 - `def createUser(data)` is **correct**.
   -  `def addUser(data)` is **not correct**
 - `def getUser(data)` is **correct**.
 - `def updateUser(data)` is **correct**.
 - `def removeUser(data)` is **correct**.
   - `def deleteUser(data)` is **not correct**.
-
-The difference between Upload and Create is not straightforward, hence:
-- **Upload** is used to **send data to the server** (videos, images, etc).
-- **Create** is used to **create an entry in the database**.
 
 # Data types
 
