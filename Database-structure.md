@@ -1,0 +1,1 @@
+![](https://github.com/Belberus/ThanosDidNothingWrong/blob/master/images/CVG_BBDD.png)
