@@ -1,15 +1,16 @@
 ## Action in kitchen
-* `dataset_name` (Recording) 
-   * `video1.mp4`
-   * `video2.mp4`
-   * `video1` (unwrap)
-       * `00000001.jpg`
-       * `00000002.jpg`
-       * ...
-   * ...
-   * `cam_ext_params.txt`
-   * `cam_int_params.txt`
-      
+* dataset_name
+   * tracks3d
+   * videos
+      * video00
+      * video01
+      * ...
+   * cameras
+      * camera00
+      * camera01
+      * ...
+
+(For more details about the folder data check [Folder content](https://github.com/Belberus/ThanosDidNothingWrong/wiki/Folder-content) wiki page)
 
 ## Pose track:
 * `dataset_name`
