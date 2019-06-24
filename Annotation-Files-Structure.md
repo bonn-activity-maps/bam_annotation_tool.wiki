@@ -1,0 +1,58 @@
+# PoseTrack
+
+Annotations from the PoseTrack dataset are provided as .json files for each sequence individually. 
+
+At top level, each .json file stores a dictionary with three elements:
+
+ * images
+ * annotations
+  * categories
+
+## The ‘images’ element
+
+...is a list of described images in this file. The list must contain the information 
+for all images referenced by a person description in the file. Each list element is a dictionary 
+and contains fields: 
+* `has_no_densepose`
+* `is_labeled`, `file_name`
+*  `nframes`, `frame_id`
+*  `vid_id`
+*  `id`. 
+
+The file name refers to the original posetrack image, e.g.,
+`images/val/023736_mpii_test/000000.jpg`.
+
+**There should be a flag whether to load non_labeled images or not**
+## The ‘annotations’ element
+
+This is another list of dictionaries. Each item of the list describes one
+detected person and is itself a dictionary. it has the following
+fields:
+
+* `image_id` (int, an image with a corresponding id must be in `images`),
+* `track_id` (int, the track this person is performing; unique per frame),`
+* `keypoints` (list of floats, length three times number of estimated keypoints
+  in order x, y, v  for every point. The third value per keypoint indicates whether the joint is annotated v=1 or not v=0),
+* `scores` (list of float, length number of estimated keypoints; can be ignored),
+* `id`: (int, annotation_id)
+* `bbox`: person bounding box
+* `category_id`: always set to 1, can be ignored
+* `bbox_head`: head bounding box
+
+## The ‘categories’ element
+
+The categories element must be a list containing precisely one item, describing
+the person structure. The dictionary must contain a field
+* `name`: `person`
+* `keypoints`:  list of strings which must be [`nose`, `upper_neck`, `head_top`, `left_shoulder`,
+`right_shoulder`, `left_elbow`, `right_elbow`, `left_wrist`, `right_wrist`,
+`left_hip`, `right_hip`, `left_knee`, `right_knee`, `left_ankle`,
+`right_ankle`]
+* `id`: category_id, fixed
+* `supercategory`: fixed
+* `skeleton`: List of edges defining the skeleton structure. We might want to come up with a better structure
+
+
+
+
+
