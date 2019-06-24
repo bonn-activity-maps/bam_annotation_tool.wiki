@@ -39,6 +39,19 @@ fields:
 * `category_id`: always set to 1, can be ignored
 * `bbox_head`: head bounding box
 
+### Anotation labels
+
+Each Keypoint hat a state:
+* `not visible / not annotated`: 0
+* `occluded`: 1
+* `visible`: 2
+
+Each Bounding Box has a state: 
+* `truncated`: 0 -> the entire person is not completely inside the bounding box
+* `occluded`: 1 -> person is partially occluded
+* `heavy occlusion`: 2 
+* `visible`: 3
+
 ## The ‘categories’ element
 
 The categories element must be a list containing precisely one item, describing
