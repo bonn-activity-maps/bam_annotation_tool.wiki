@@ -40,3 +40,9 @@ Each role has different privileges:
 - User can only manipulate data assigned to them. 
 - Admin can manage users and tasks for the datasets it is assigned to. 
 - Root can do all of the aforementioned and also manage datasets and admin users.
+
+## Dataset Types
+There are two dataset types currently implemented or on its way to be: PoseTrack and ActionInKitchen.
+They are sometimes directly mentioned in the code, and then they will always be:
+- "poseTrack" for PoseTrack, sometimes defined in the object and referenced as "this.pt" or "self.pt"
+- "actionInKitchen" for ActionInKitchen, sometimes defined in the object and referenced as "this.aik" or "self.aik"
