@@ -33,10 +33,10 @@ fields:
 * `track_id` (int, the track this person is performing; unique per frame),`
 * `keypoints` (list of floats, length three times number of estimated keypoints
   in order x, y, v  for every point. The third value per keypoint indicates whether the joint is annotated v=1 or not v=0),
-* `scores` (list of float, length number of estimated keypoints; can be ignored),
+* `scores` (list of float, length number of estimated keypoints; can be ignored, **not written, not saved**.),
 * `id`: (int, annotation_id)
 * `bbox`: person bounding box
-* `category_id`: always set to 1, can be ignored
+* `category_id`: always set to 1, can be ignored, **written, saved**
 * `bbox_head`: head bounding box
 
 ### Anotation labels
@@ -64,6 +64,12 @@ the person structure. The dictionary must contain a field
 * `id`: category_id, fixed
 * `supercategory`: fixed
 * `skeleton`: List of edges defining the skeleton structure. We might want to come up with a better structure
+
+# Suplemental notes
+Joint order in the annotation file:
+nose, neck, head_top, l_ignore_kpt, r_ignore_kpt, l_shoulder, r_shoulder, l_elbow, r_elbow, l_wrist, r_wrist, l_hip, r_hip, l_knee, r_knee, l_ankle, r_ankle
+
+For consistency with the mscoco api, we need to have 17 joints. For that reason we have two keypoints (l_ignore_kpt, r_ignore_kpt) which are set to (0, 0, 0) always
 
 
 
