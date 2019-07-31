@@ -1,3 +1,6 @@
+## Data persistence 
+The data of datasets and database is persisted in **/usr/share/cvg/datasets** and **/usr/share/cvg/mongodb**
+
 ## Action in kitchen
 * dataset_name
    * tracks3d
