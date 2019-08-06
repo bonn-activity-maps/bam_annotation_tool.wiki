@@ -38,7 +38,7 @@ Easy peasy, right?
 Just 
 >sh launch.sh -daweb
 
-That's it.## 
+That's it. 
 
 # Accessing the webpage via Firefox
 Now here's where things get interesting, we need to make a _double_ ssh tunnel through your Informatik account from your PC to the CVG machine. There are better ways to do it than the hereby given, but these will do.
