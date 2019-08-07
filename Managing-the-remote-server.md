@@ -6,7 +6,7 @@ To access the server, the first step will be to connect to the Informatik login 
 >
 > Type password: (yourpassword)
 
-And... _tada_! We are into the Informatik network. We are now able to, once again, ssh into our remote machine, **cvg25**, with our username.
+And we are into the Informatik network. We are now able to, once again, ssh into our remote machine, **cvg25**, with our username.
 
 >ssh (yourcvgaccount)@cvg25
 >
@@ -32,8 +32,6 @@ Kill the old container with
 Launch a new container with
 >sh launch.sh -daweb
 
-Easy peasy, right?
-
 ## Deploying for the first time
 Just 
 >sh launch.sh -daweb
@@ -50,7 +48,7 @@ Type in:
 - `localhost:(localport)` is the address you will be accessing from your browser to connect, so make sure that `localport` is different from `remoteport`.
 - `remoteport` is the port where the web server is running in the remote machine.
 
-What we do here is redirecting our `localhost:(localport)` address to `localhost:(remoteport)` of the remote machine. Or something like that, I didn't come up with this.
+What we do here is redirecting our `localhost:(localport)` address to `localhost:(remoteport)` of the remote machine. Or something like that.
 
 
 ## Creating the second tunnel Informatik <--> CVG
@@ -68,9 +66,9 @@ Type in:
 Here we are setting up the traffic redirect from the machine through the Informatik machine and into your pc. Again, something like that.
 
 ## Open Firefox
-And type in the address bar:
+Finally, type in the address bar:
 > localhost:(localport)
 
 With the same `localport` you chose before. And magically, the login page should show up on your browser! 
 
-If it doesn't, contact me at @dari1495 or something, I don't know, it works for me so it should for you too.
+If it doesn't, contact me at @dari1495 
