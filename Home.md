@@ -27,3 +27,11 @@ Ignore `WARNING: shell and server versions do not match` error.
 ## Reset DB
 (inside src/)
 - **mongo 172.18.0.2:27017/users db/reset.js**
+
+## Logs
+Visualize the logs of the application and database
+- **docker logs src_web_1**
+- **docker logs src_db_1**
+
+Help:
+- **docker logs --help**
