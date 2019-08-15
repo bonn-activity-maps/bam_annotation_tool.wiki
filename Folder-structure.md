@@ -1,6 +1,9 @@
 ## Data persistence 
 The data of datasets and database is persisted in **/usr/share/cvg/datasets** and **/usr/share/cvg/mongodb**
 
+## Export annotations
+The annotations are stored in **cvg/datasets** in a json file  **dataset_name.json**
+
 ## Action in kitchen
 * Dataset: https://drive.google.com/file/d/1YnPoxnwOMaGtST2brBoKHYY2zzZwNGev/view?usp=sharing
 * dataset_name
