@@ -25,9 +25,9 @@ If you are redeploying don't forget to pull the latest version of the code from 
 >
 >(your Github credentials)
 
-## Redeploying
+## Redeploying web application
 Kill the old container with
->sh launch.sh -sweb
+>sh launch.sh -saweb
 
 Launch a new container with
 >sh launch.sh -daweb
@@ -37,6 +37,18 @@ Just
 >sh launch.sh -daweb
 
 That's it. 
+
+## Redeploying database
+Kill the old container with
+>sh launch.sh -sdb
+
+Launch a new container with
+>sh launch.sh -dldb
+
+This won't remove the stored data.
+
+## All options:
+>sh launch.sh -h
 
 # Accessing the webpage via Firefox
 Now here's where things get interesting, we need to make a _double_ ssh tunnel through your Informatik account from your PC to the CVG machine. There are better ways to do it than the hereby given, but these will do.
