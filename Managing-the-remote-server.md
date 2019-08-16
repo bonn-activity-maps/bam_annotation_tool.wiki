@@ -47,7 +47,7 @@ Launch a new container with
 
 This won't remove the stored data.
 
-## All options:
+## All options
 >sh launch.sh -h
 
 # Accessing the webpage via Firefox
