@@ -23,24 +23,23 @@ where `cid` is the camera id starting at `0`. The video frames are stored for ea
 where `frame` represents the current frame.
 
 ### cameras
-The **cameras** folder contains the intrinsic and extrinsic camera parameters for each frame separately! This structure is needed as cameras might change (due to them being moved)! The folder structure is organizes in similar fashion to **videos** where we handle each camera using the following naming conventions: for the folders:
+The **cameras** folder contains the intrinsic and extrinsic camera parameters for each camera. The folder structure is organized in similar fashion to **videos** where we handle each camera using the following naming conventions: for the camera parameters:
 ```js
-"camera%02d" % cid
+"camera%02d.json" % cid
 ```
-and for the camera parameters:
-```js
-"frame%09d.json" % frame
-```
+
 where the camera is structured as follows:
 ```js
-{
+[ {
     "K": [3x3],  /* K camera matrix */
     "rvec": [3x1], 
     "tvec": [3x1],
     "distCoef": [5x1],
     "w": 1280,
-    "h": 720
-}
+    "h": 720,
+    "start_frame": x, 
+    "end_frame": y}
+}, ...]
 ```
 The camera parameters where obtained by calibration using OpenCV.
 
