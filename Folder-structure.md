@@ -7,14 +7,14 @@ The annotations are stored in **cvg/datasets** in a json file  **dataset_name.js
 ## Action in kitchen
 * Dataset: https://drive.google.com/file/d/1YnPoxnwOMaGtST2brBoKHYY2zzZwNGev/view?usp=sharing
 * dataset_name
-   * tracks3d
+   * poses
    * videos
-      * video00
-      * video01
+      * camera00
+      * camera00
       * ...
    * cameras
-      * camera00
-      * camera01
+      * camera00.json
+      * camera01.json
       * ...
 
 (For more details about the folder data check [Folder content](https://github.com/Belberus/ThanosDidNothingWrong/wiki/Folder-content) wiki page)
