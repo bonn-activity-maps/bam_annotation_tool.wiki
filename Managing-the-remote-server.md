@@ -81,6 +81,26 @@ Here we are setting up the traffic redirect from the machine through the Informa
 Finally, type in the address bar:
 > localhost:(localport)
 
-With the same `localport` you chose before. And magically, the login page should show up on your browser! 
+With the same `localport` you chose before. And magically, the login page should show up on your browser!
 
-If it doesn't, contact me at @dari1495 
+If it doesn't, contact me at @dari1495  
+
+# Redeploy using script
+>./deploy -tunnel
+
+You should execute it in your pc.
+
+It opens the tunnel between your pc and the login server.
+It will ask for your user and password from the informatik account.
+
+When you finish, you should close the tunnel (CTRL+C) 
+
+>./deploy -redeploy
+
+You should execute it in the remote server.
+
+Pull from github, stop the web application and start the new version.
+
+Git will ask for your credentials.
+
+
