@@ -107,11 +107,11 @@ Git will ask for your credentials.
 
 Backup the existing data in cvg database in the directory with the actual date:
 
-> sudo mongodump --host "172.18.0.2:27017" --out /media/cvg_anno/569447f6-610a-41ef-872d-d1b76e2b4625/cvg_anno/'date' --db cvg --forceTableScan
+> sudo mongodump --host "172.18.0.2:27017" --out /media/cvg_anno/569447f6-610a-41ef-872d-d1b76e2b4625/cvg_anno/backups/'date' --db cvg --forceTableScan
 
 Restore the selected backup (by date). --db option allows to select the name of the database, if it doesn't exist in mongo, it will be created:
 
->sudo mongorestore --host "172.18.0.2:27017" --db cvg /media/cvg_anno/569447f6-610a-41ef-872d-d1b76e2b4625/cvg_anno/'date'/cvg
+>sudo mongorestore --host "172.18.0.2:27017" --db cvg /media/cvg_anno/569447f6-610a-41ef-872d-d1b76e2b4625/cvg_anno/backups/'date'/cvg
 
 
 
