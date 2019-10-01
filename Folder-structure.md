@@ -1,5 +1,10 @@
 ## Data persistence 
-The data of datasets and database is persisted in **/usr/share/cvg/datasets** and **/usr/share/cvg/mongodb**
+The data of datasets and database is persisted in:
+* /media/cvg_anno/569447f6-610a-41ef-872d-d1b76e2b4625/cvg_anno/datasets
+* /media/cvg_anno/569447f6-610a-41ef-872d-d1b76e2b4625/cvg_anno/mongodb
+
+Backups:
+* /home/cvg_anno/Data/datasets/actions_in_kitchens/database_backups
 
 ## Export annotations
 The annotations are stored in **cvg/datasets** in a json file  **dataset_name.json**
