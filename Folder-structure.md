@@ -25,6 +25,7 @@ The annotations are stored in **cvg/datasets** in a json file  **dataset_name.js
 (For more details about the folder data check [Folder content](https://github.com/Belberus/ThanosDidNothingWrong/wiki/Folder-content) wiki page)
 
 ## Pose track:
+* Dataset: https://uni-bonn.sciebo.de/s/hiYXxFo27oyAwiL
 * `dataset_name`
    * `annotations`
       * `train`, `val`, `test` (subsets). Each subset folder will contain a *.json file for each of the annotated sequences
