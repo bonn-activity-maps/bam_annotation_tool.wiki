@@ -2,6 +2,7 @@
 - Docker: **sudo apt-get install docker**
 - Docker compose: **sudo apt-get install docker-compose**
 - Mongo client for initializing DB: **sudo apt-get install mongodb-clients**
+- Npm: **sudo apt-get install npm**
 
 # Automatic mode
 - **sudo ./launch.sh** (Check the options with -h)
@@ -17,6 +18,9 @@
 - To run:
 **sudo docker-compose up \<service\>**
 
+## Install npm modules
+(inside src/static)
+- **npm install**
 
 ## Initialize DB
 (inside src/)
