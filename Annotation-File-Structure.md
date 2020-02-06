@@ -43,14 +43,8 @@ fields:
 
 Each Keypoint hat a state:
 * `not visible / not annotated`: 0
-* `occluded`: 1
-* `visible`: 2
-
-Each Bounding Box has a state: 
-* `truncated`: 0 -> the entire person is not completely inside the bounding box
-* `occluded`: 1 -> person is partially occluded
-* `heavy occlusion`: 2 
-* `visible`: 3
+* `visible`: 1
+* `occluded`: 2
 
 ## The ‘categories’ element
 
