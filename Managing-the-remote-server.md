@@ -109,13 +109,24 @@ Backup the existing data in cvg database in the directory with the actual date.
 
 Date format: YYYY-MM-DD
 
-> sudo mongodump --host "172.18.0.2:27017" --out /home/cvg_anno/Data/datasets/actions_in_kitchens/database_backups/'date' --db cvg --forceTableScan
+> mongodump --host "127.0.0.1:27017" --out /home/cvg_anno/database_backups/$(date +"%Y-%m-%d_%H:%M:%S") --db cvg --forceTableScan
 
 Restore the selected backup (by date). --db option allows to select the name of the database, if it doesn't exist in mongo, it will be created:
 
->sudo mongorestore --host "172.18.0.2:27017" --db cvg /home/cvg_anno/Data/datasets/actions_in_kitchens/database_backups/'date'/cvg
+>sudo mongorestore --host "127.0.0.1:27017" --db cvg /home/cvg_anno/database_backups/'date'/cvg
 
+## Backups process
 
+**databaseBackups.sh** (in /etc/cron.daily, server. Around 2am)
+- Create the backup in /home/cvg_anno/database_backups/'date'
+- Merge overlapping actions 
+- Remove backups older than 2 days
+
+**removeOldBackups.sh** (in /etc/cron.daily, cvg25. Around 12am)
+- Remove backups older than 7 days
+
+**copyBackups.sh** (in /usr/share/cvg, cvg25. Around 3am)
+- Copy backups from /home/cvg_anno/database_backups in server to /home/cvg_anno/Data/datasets/actions_in_kitchens/database_backups/ in cvg25 
 
 
 
