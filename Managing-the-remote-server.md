@@ -7,7 +7,9 @@
 # Deploy and Redeploy
 First of all, log yourself into the machine as explained above.
 
-Now, you should navigate to the source code folder, which is for now located in `/home/cvg_anno/ThanosDidNothingWrong/src`. Then;
+Now, you should navigate to the source code folder, which is for now located in `/home/cvg_anno/ThanosDidNothingWrong/src`. 
+Datasets are located in `/usr/storage`
+Then;
 
 ## Updating the source code
 If you are redeploying don't forget to pull the latest version of the code from Github.
