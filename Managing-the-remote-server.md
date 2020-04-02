@@ -49,7 +49,7 @@ http://188.138.127.15:82/
 
 # Mongo database backup
 
-Backup the existing data in cvg database in the directory with the actual date.
+Backup the existing data in cvg database in the directory `/home/cvg_anno/database_backups` with the actual date.
 
 Date format: YYYY-MM-DD
 
