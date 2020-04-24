@@ -1,8 +1,7 @@
 # Requirements
 - Docker: **sudo apt-get install docker**
 - Docker compose: **sudo apt-get install docker-compose**
-- Mongo client for initializing DB: **sudo apt-get install -y mongodb-org=4.2.3 mongodb-org-shell=4.2.3 mongodb-org-mongos=4.2.3 mongodb-org-tools=4.2.3
-**
+- Mongo client for initializing DB: **sudo apt-get install -y mongodb-org=4.2.3 mongodb-org-shell=4.2.3 mongodb-org-mongos=4.2.3 mongodb-org-tools=4.2.3**
 - Npm: **sudo apt-get install npm**
 
 # Automatic mode
