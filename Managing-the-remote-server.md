@@ -35,6 +35,8 @@ Now we should be seeing a list of terminals called something like "windows" and 
 
 In case the console appears to be "partitioned" into different terminals, you can switch between them by pressing `ctrl+B` and `arrow keys` to navigate. Intuitively, the direction of the arrow keys is the direction you will move the cursor into the next terminal.
 
+Tmux cheatsheet: https://gist.github.com/henrik/1967800
+
 ### Killing the active server
 Once we find the terminal with the running server (you should be able to identify it by the output), simply kill it with
 `ctrl+C`
