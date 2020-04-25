@@ -21,8 +21,8 @@ If you are redeploying don't forget to pull the latest version of the code from 
 ## Redeploying web application
 
 ### Managing tmux
-Open tmux terminal with
->tmux
+Open tmux terminal 'webserver' with
+>tmux a -t webserver
 
 tmux is like a normal terminal, but with some more options. To use these options, activate command mode with
 `ctrl+B`
