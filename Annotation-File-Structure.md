@@ -61,7 +61,7 @@ the person structure. The dictionary must contain a field
 
 # Suplemental notes
 Joint order in the annotation file:
-nose, neck, head_top, l_ignore_kpt, r_ignore_kpt, l_shoulder, r_shoulder, l_elbow, r_elbow, l_wrist, r_wrist, l_hip, r_hip, l_knee, r_knee, l_ankle, r_ankle
+`nose, neck, head_top, l_ignore_kpt, r_ignore_kpt, l_shoulder, r_shoulder, l_elbow, r_elbow, l_wrist, r_wrist, l_hip, r_hip, l_knee, r_knee, l_ankle, r_ankle`
 
 For consistency with the mscoco api, we need to have 17 joints. For that reason we have two keypoints (l_ignore_kpt, r_ignore_kpt) which are set to (0, 0, 0) always
 
