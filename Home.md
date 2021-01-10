@@ -23,16 +23,6 @@
 (inside src/static)
 - **npm install**
 
-## Initialize DB
-(inside src/)
-- **mongo 172.18.0.2:27017/cvg db/initialize.js**
-
-Ignore `WARNING: shell and server versions do not match` error.
-
-## Reset DB
-(inside src/)
-- **mongo 172.18.0.2:27017/users db/reset.js**
-
 ## Logs
 Visualize the logs of the application and database
 - **docker logs src_web_1**
