@@ -39,7 +39,7 @@ Launch the new version in the tmux terminal
 
 This installs pip requirements, npm packages and launch the new version
 
-Now, you can switch back to other terminal to keep on working, or just close the terminal and tmux will stay open in the background. **DO NOT DO `ctrl+D` to exit tmux** , if you're working with a graphical linux distro (like Ubuntu), which you should, **simply close your local terminal window**.
+Now, you can switch back to other terminal to keep on working, or just close the terminal and tmux will stay open in the background. **DO NOT DO `ctrl+D` to exit tmux** but rather do `ctrl+B` and then hit `d` to detach. If you're working with a graphical linux distro (like Ubuntu), **simply close your local terminal window**.
 
 
 ## Deploying for the first time
